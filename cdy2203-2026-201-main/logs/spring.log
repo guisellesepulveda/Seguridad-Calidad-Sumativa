@@ -1,0 +1,76 @@
+2026-05-03T21:30:08.318-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.InvoiceControllerTests             : Starting InvoiceControllerTests using Java 21.0.6 with PID 69477 (started by guiselle in /Users/guiselle/Downloads/Seguridad-Calidad-Sumativa/cdy2203-2026-201-main)
+2026-05-03T21:30:08.324-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.InvoiceControllerTests             : No active profile set, falling back to 1 default profile: "default"
+2026-05-03T21:30:10.693-04:00  INFO 69477 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-05-03T21:30:11.867-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-03T21:30:11.868-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-03T21:30:11.870-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-05-03T21:30:11.944-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.InvoiceControllerTests             : Started InvoiceControllerTests in 4.042 seconds (process running for 5.743)
+2026-05-03T21:30:13.204-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend deletePet failed status=null body=null
+2026-05-03T21:30:13.209-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend updatePet failed status=null body=null
+2026-05-03T21:30:13.214-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getPets failed status=null body=null
+2026-05-03T21:30:13.228-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend createAppointment failed status=null body=null
+2026-05-03T21:30:13.252-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend createPatient failed status=null body=null
+2026-05-03T21:30:13.256-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getAvailablePets failed status=null body=null
+2026-05-03T21:30:13.260-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getAppointments failed status=null body=null
+2026-05-03T21:30:13.265-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getInvoices failed status=null body=null
+2026-05-03T21:30:13.270-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend createPet failed status=null body=null
+2026-05-03T21:30:13.275-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getInvoiceById failed status=null body=null
+2026-05-03T21:30:13.285-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend getPatients failed status=null body=null
+2026-05-03T21:30:13.297-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend searchPets failed status=null body=null
+2026-05-03T21:30:13.309-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.BackendService   : Backend login failed status=401 UNAUTHORIZED body=Unauthorized
+2026-05-03T21:30:13.330-04:00  INFO 69477 --- [seguridadcalidad] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.duoc.seguridadcalidad.PatientRestControllerTest]: PatientRestControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-03T21:30:13.355-04:00  INFO 69477 --- [seguridadcalidad] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.duoc.seguridadcalidad.SeguridadcalidadApplication for test class com.duoc.seguridadcalidad.PatientRestControllerTest
+2026-05-03T21:30:13.975-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.PatientRestControllerTest          : Starting PatientRestControllerTest using Java 21.0.6 with PID 69477 (started by guiselle in /Users/guiselle/Downloads/Seguridad-Calidad-Sumativa/cdy2203-2026-201-main)
+2026-05-03T21:30:13.975-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.PatientRestControllerTest          : No active profile set, falling back to 1 default profile: "default"
+2026-05-03T21:30:14.278-04:00  WARN 69477 --- [seguridadcalidad] [main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 8586cc83-59a7-48e4-ac5f-78d0ad6f9f0c
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-03T21:30:14.291-04:00  INFO 69477 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-03T21:30:14.348-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-03T21:30:14.348-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-03T21:30:14.349-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-05-03T21:30:14.365-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.PatientRestControllerTest          : Started PatientRestControllerTest in 0.457 seconds (process running for 8.164)
+2026-05-03T21:30:14.378-04:00  WARN 69477 --- [seguridadcalidad] [main] c.d.s.PatientRestController              : GET /api/patients missing authentication token
+2026-05-03T21:30:14.475-04:00  WARN 69477 --- [seguridadcalidad] [main] c.d.s.PatientRestController              : POST /api/patients missing authentication token
+2026-05-03T21:30:14.489-04:00  INFO 69477 --- [seguridadcalidad] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.duoc.seguridadcalidad.AppointmentRestControllerTest]: AppointmentRestControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-03T21:30:14.498-04:00  INFO 69477 --- [seguridadcalidad] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.duoc.seguridadcalidad.SeguridadcalidadApplication for test class com.duoc.seguridadcalidad.AppointmentRestControllerTest
+2026-05-03T21:30:14.532-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.AppointmentRestControllerTest      : Starting AppointmentRestControllerTest using Java 21.0.6 with PID 69477 (started by guiselle in /Users/guiselle/Downloads/Seguridad-Calidad-Sumativa/cdy2203-2026-201-main)
+2026-05-03T21:30:14.532-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.AppointmentRestControllerTest      : No active profile set, falling back to 1 default profile: "default"
+2026-05-03T21:30:14.701-04:00  WARN 69477 --- [seguridadcalidad] [main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: c75d4c68-b47c-4767-9452-521306432717
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-03T21:30:14.711-04:00  INFO 69477 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-03T21:30:14.750-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-03T21:30:14.750-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-03T21:30:14.751-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-05-03T21:30:14.761-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.AppointmentRestControllerTest      : Started AppointmentRestControllerTest in 0.258 seconds (process running for 8.56)
+2026-05-03T21:30:14.794-04:00  WARN 69477 --- [seguridadcalidad] [main] c.d.s.AppointmentRestController          : GET /api/appointments missing authentication token
+2026-05-03T21:30:14.807-04:00  WARN 69477 --- [seguridadcalidad] [main] c.d.s.AppointmentRestController          : POST /api/appointments missing authentication token
+2026-05-03T21:30:14.818-04:00  INFO 69477 --- [seguridadcalidad] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.duoc.seguridadcalidad.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-03T21:30:14.826-04:00  INFO 69477 --- [seguridadcalidad] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.duoc.seguridadcalidad.SeguridadcalidadApplication for test class com.duoc.seguridadcalidad.AuthControllerTest
+2026-05-03T21:30:14.854-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.seguridadcalidad.AuthControllerTest  : Starting AuthControllerTest using Java 21.0.6 with PID 69477 (started by guiselle in /Users/guiselle/Downloads/Seguridad-Calidad-Sumativa/cdy2203-2026-201-main)
+2026-05-03T21:30:14.855-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.seguridadcalidad.AuthControllerTest  : No active profile set, falling back to 1 default profile: "default"
+2026-05-03T21:30:15.008-04:00  WARN 69477 --- [seguridadcalidad] [main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 85874c45-4d85-4791-8ce2-bbf2b9d2f328
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-03T21:30:15.019-04:00  INFO 69477 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-03T21:30:15.059-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-03T21:30:15.060-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-03T21:30:15.061-04:00  INFO 69477 --- [seguridadcalidad] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-05-03T21:30:15.070-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.seguridadcalidad.AuthControllerTest  : Started AuthControllerTest in 0.24 seconds (process running for 8.869)
+2026-05-03T21:30:15.206-04:00 ERROR 69477 --- [seguridadcalidad] [main] c.duoc.seguridadcalidad.AuthController   : Error de conexión con el backend: Backend is down
+2026-05-03T21:30:15.240-04:00  INFO 69477 --- [seguridadcalidad] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.duoc.seguridadcalidad.SeguridadcalidadApplicationTests]: SeguridadcalidadApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-03T21:30:15.241-04:00  INFO 69477 --- [seguridadcalidad] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.duoc.seguridadcalidad.SeguridadcalidadApplication for test class com.duoc.seguridadcalidad.SeguridadcalidadApplicationTests
+2026-05-03T21:30:15.276-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.SeguridadcalidadApplicationTests   : Starting SeguridadcalidadApplicationTests using Java 21.0.6 with PID 69477 (started by guiselle in /Users/guiselle/Downloads/Seguridad-Calidad-Sumativa/cdy2203-2026-201-main)
+2026-05-03T21:30:15.276-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.SeguridadcalidadApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-05-03T21:30:15.554-04:00  INFO 69477 --- [seguridadcalidad] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-05-03T21:30:15.660-04:00  INFO 69477 --- [seguridadcalidad] [main] c.d.s.SeguridadcalidadApplicationTests   : Started SeguridadcalidadApplicationTests in 0.416 seconds (process running for 9.459)
