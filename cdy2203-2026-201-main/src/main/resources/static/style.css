@@ -405,4 +405,38 @@ body {
       padding: 0;
     }
   }
+
+  /* Utility classes replacing inline styles for CSP compliance */
+  .hidden-by-default {
+    display: none;
+  }
+
+  .search-form-margin {
+    margin-bottom: 1rem;
+  }
+
+  .message-margin {
+    margin-bottom: 0.75rem;
+  }
+
+  .pet-photo-preview {
+    display: none;
+  }
+
+  .error-message {
+    color: red;
+    margin-top: 1rem;
+  }
+
+  .pet-actions {
+    white-space: nowrap;
+  }
+
+  .pet-actions .btn {
+    margin-right: 4px;
+  }
+
+  .pet-actions .btn:last-child {
+    margin-right: 0;
+  }
   
